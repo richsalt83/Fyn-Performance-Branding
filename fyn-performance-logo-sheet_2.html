@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>fyn Performance — Logo Sheet</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --charcoal:   #413D3D;
+    --dark-grey:  #756463;
+    --mid:        #938685;
+    --light:      #B0A7A7;
+    --pale:       #ECEAEA;
+    --offwhite:   #F6F6F6;
+    --white:      #FFFFFF;
+    --green:      #87BBAC;
+    --teal:       #00C9B1;
+    --rule:       #DEDAD9;
+  }
+
+  body {
+    background: var(--pale);
+    font-family: 'Manrope', sans-serif;
+    color: var(--charcoal);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    background: var(--charcoal);
+    padding: 28px 52px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .header-left { display: flex; flex-direction: column; gap: 4px; }
+  .header-eyebrow {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 300;
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--light);
+  }
+  .header-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    color: #fff;
+    letter-spacing: -0.01em;
+  }
+  .header-title span { color: var(--teal); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .header-right {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--mid);
+  }
+
+  /* ── SECTION LABEL ── */
+  .section-label {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 32px 52px 16px;
+  }
+  .section-label-text {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--teal);
+    white-space: nowrap;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .section-rule {
+    flex: 1;
+    height: 1px;
+    background: var(--rule);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* ── GRID LAYOUTS ── */
+  .grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3px;
+    padding: 0 52px;
+  }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3px;
+    padding: 0 52px;
+  }
+  .grid-4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 3px;
+    padding: 0 52px;
+  }
+
+  /* ── LOGO DISPLAY CELL ── */
+  .logo-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 44px 32px 28px;
+    gap: 28px;
+    position: relative;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .logo-cell-label {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 500;
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--mid);
+    text-align: center;
+  }
+  .logo-cell-label.dark { color: rgba(255,255,255,0.35); }
+
+  /* Backgrounds */
+  .bg-white    { background: var(--white); }
+  .bg-offwhite { background: var(--offwhite); }
+  .bg-pale     { background: var(--pale); }
+  .bg-charcoal { background: var(--charcoal); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .bg-dark     { background: #1A1A1A; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .bg-teal     { background: var(--teal); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .bg-green    { background: var(--green); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  /* ── THE MARK — reusable components ── */
+
+  /* Full lockup: fyn. stacked above PERFORMANCE */
+  .mark-full {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .mark-wordmark {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 0.04em;
+  }
+  .mark-wordmark .fyn   { color: var(--charcoal); }
+  .mark-wordmark .dot   { color: var(--teal); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .mark-wordmark .fyn-w { color: #ffffff; }
+  .mark-wordmark .dot-w { color: var(--teal); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .mark-wordmark .fyn-g { color: var(--light); }
+
+  .mark-sub {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--mid);
+  }
+  .mark-sub-white {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+  }
+  .mark-sub-teal {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.35);
+  }
+
+  /* Inline lockup: fyn. PERFORMANCE on one line */
+  .mark-inline {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .mark-inline-div {
+    width: 1px;
+    background: var(--rule);
+    align-self: stretch;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .mark-inline-div-white {
+    width: 1px;
+    background: rgba(255,255,255,0.2);
+    align-self: stretch;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Icon only: fyn. large */
+  .mark-icon {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 0.04em;
+  }
+
+  /* ── SIZE SCALE ── */
+  .sz-xl  { font-size: 72px; }
+  .sz-lg  { font-size: 48px; }
+  .sz-md  { font-size: 32px; }
+  .sz-sm  { font-size: 22px; }
+  .sz-xs  { font-size: 16px; }
+  .sz-xxs { font-size: 11px; }
+
+  .sub-lg  { font-size: 11px; }
+  .sub-md  { font-size: 9px;  }
+  .sub-sm  { font-size: 8px;  }
+
+  /* ── COLOUR PALETTE SECTION ── */
+  .palette {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 3px;
+    padding: 0 52px;
+  }
+  .swatch-cell {
+    display: flex;
+    flex-direction: column;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .swatch-block {
+    height: 80px;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .swatch-info {
+    background: var(--offwhite);
+    padding: 12px 14px;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .swatch-name {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+    color: var(--charcoal);
+    margin-bottom: 2px;
+  }
+  .swatch-hex {
+    font-family: 'DM Mono', monospace, 'Manrope', sans-serif;
+    font-size: 11px;
+    color: var(--mid);
+    font-weight: 400;
+  }
+  .swatch-role {
+    font-family: 'Manrope', sans-serif;
+    font-size: 10px;
+    color: var(--light);
+    margin-top: 3px;
+  }
+
+  /* ── USAGE RULES ── */
+  .rules-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3px;
+    padding: 0 52px;
+  }
+  .rule-cell {
+    background: var(--offwhite);
+    padding: 28px 32px;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .rule-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--charcoal);
+    margin-bottom: 16px;
+  }
+  .rule-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .rule-dot {
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 6px;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .dot-green { background: var(--teal); }
+  .dot-red   { background: #C0392B; }
+  .rule-text {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: var(--dark-grey);
+  }
+  .rule-text strong { font-weight: 700; color: var(--charcoal); }
+
+  /* ── TYPE SPECIMEN ── */
+  .type-cell {
+    background: var(--offwhite);
+    padding: 32px 36px;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .type-label {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 12px;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .type-specimen-text {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 36px;
+    letter-spacing: -0.02em;
+    color: var(--charcoal);
+    line-height: 1;
+  }
+  .type-detail {
+    font-family: 'Manrope', sans-serif;
+    font-size: 11px;
+    color: var(--mid);
+    margin-top: 8px;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--charcoal);
+    padding: 22px 52px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 32px;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .footer-mark {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: -0.01em;
+    color: var(--light);
+  }
+  .footer-mark span { color: var(--teal); }
+  .footer-note {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+    font-size: 11px;
+    color: var(--mid);
+  }
+  .footer-note strong { color: var(--teal); font-weight: 600; }
+
+  .spacer { height: 3px; }
+
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-left">
+    <div class="header-eyebrow">Brand identity</div>
+    <div class="header-title">f<span style="margin-right:-0.04em;">y</span>n<span>.</span> Performance — Logo sheet</div>
+  </div>
+  <div class="header-right">Official mark · All variants</div>
+</div>
+
+<!-- ══════════════════════
+     PRIMARY MARK
+══════════════════════ -->
+<div class="section-label">
+  <div class="section-label-text">Primary mark</div>
+  <div class="section-rule"></div>
+</div>
+
+<div class="grid-3">
+
+  <!-- On white -->
+  <div class="logo-cell bg-white">
+    <div class="mark-full">
+      <div class="mark-wordmark sz-xl"><span class="fyn">f<span style="margin-right:-0.04em;">y</span>n</span><span class="dot">.</span></div>
+      <div class="mark-sub sub-lg">Performance</div>
+    </div>
+    <div class="logo-cell-label">On white</div>
+  </div>
+
+  <!-- On pale grey -->
+  <div class="logo-cell bg-pale">
+    <div class="mark-full">
+      <div class="mark-wordmark sz-xl"><span class="fyn">f<span style="margin-right:-0.04em;">y</span>n</span><span class="dot">.</span></div>
+      <div class="mark-sub sub-lg">Performance</div>
+    </div>
+    <div class="logo-cell-label">On pale grey (primary background)</div>
+  </div>
+
+  <!-- On charcoal -->
+  <div class="logo-cell bg-charcoal">
+    <div class="mark-full">
+      <div class="mark-wordmark sz-xl"><span class="fyn-w">f<span style="margin-right:-0.04em;">y</span>n</span><span class="dot">.</span></div>
+      <div class="mark-sub-white sub-lg">Performance</div>
+    </div>
+    <div class="logo-cell-label dark">On charcoal</div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════
+     DARK BACKGROUNDS
+══════════════════════ -->
+<div class="section-label">
+  <div class="section-label-text">Dark backgrounds — dot always stays teal</div>
+  <div class="section-rule"></div>
+</div>
+
+<div class="grid-3">
+
+  <!-- On charcoal — the most common dark use case -->
+  <div class="logo-cell bg-charcoal">
+    <div class="mark-full">
+      <div class="mark-wordmark sz-xl"><span class="fyn-w">f<span style="margin-right:-0.04em;">y</span>n</span><span class="dot">.</span></div>
+      <div class="mark-sub-white sub-lg">Performance</div>
+    </div>
+    <div class="logo-cell-label dark">On charcoal</div>
+  </div>
+
+  <!-- On near-black / ink -->
+  <div class="logo-cell bg-dark">
+    <div class="mark-full">
+      <div class="mark-wordmark sz-xl"><span class="fyn-w">f<span style="margin-right:-0.04em;">y</span>n</span><span class="dot">.</span></div>
+      <div class="mark-sub-white sub-lg">Performance</div>
+    </div>
+    <div class="logo-cell-label dark">On dark / ink</div>
+  </div>
+
+  <!-- On deep navy — common in sportswear contexts -->
+  <div class="logo-cell" style="background:#0D1F2D; -webkit-print-color-adjust:exact; print-color-adjust:exact;">
+    <div class="mark-full">
+      <div class="mark-wordmark sz-xl"><span class="fyn-w">f<span style="margin-right:-0.04em;">y</span>n</span><span class="dot">.</span></div>
+      <div class="mark-sub-white sub-lg">Performance</div>
+    </div>
+    <div class="logo-cell-label dark">On deep navy</div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════
+     INLINE LOCKUP
+══════════════════════ -->
+<div class="section-label">
+  <div class="section-label-text">Inline lockup — for headers &amp; documents</div>
+  <div class="section-rule"></div>
+</div>
+
+<div class="grid-2">
+
+  <!-- Inline on white -->
+  <div class="logo-cell bg-white" style="padding: 40px 48px;">
+    <div class="mark-inline" style="align-items:center; gap:14px;">
+      <div class="mark-wordmark sz-md"><span class="fyn">f<span style="margin-right:-0.04em;">y</span>n</span><span class="dot">.</span></div>
+      <div class="mark-inline-div"></div>
+      <div class="mark-sub sub-md" style="letter-spacing:0.26em;">Performance</div>
+    </div>
+    <div class="logo-cell-label">Inline · Light background</div>
+  </div>
+
+  <!-- Inline on charcoal -->
+  <div class="logo-cell bg-charcoal" style="padding: 40px 48px;">
+    <div class="mark-inline" style="align-items:center; gap:14px;">
+      <div class="mark-wordmark sz-md"><span class="fyn-w">f<span style="margin-right:-0.04em;">y</span>n</span><span class="dot">.</span></div>
+      <div class="mark-inline-div-white"></div>
+      <div class="mark-sub-white sub-md" style="letter-spacing:0.26em;">Performance</div>
+    </div>
+    <div class="logo-cell-label dark">Inline · Dark background</div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════
+     SIZE SCALE
+══════════════════════ -->
+<div class="section-label">
+  <div class="section-label-text">Size scale — minimum &amp; maximum usage</div>
+  <div class="section-rule"></div>
+</div>
+
+<div class="logo-cell bg-white" style="flex-direction:row; align-items:flex-end; justify-content:flex-start; gap:40px; padding:40px 52px; margin: 0 52px;">
+  <div style="display:flex;flex-direction:column;align-items:flex-start;gap:6px;">
+    <div class="mark-wordmark sz-xl"><span class="fyn">f<span style="margin-right:-0.04em;">y</span>n</span><span class="dot">.</span></div>
+    <div class="logo-cell-label" style="align-self:flex-start;">Hero / billboard</div>
+  </div>
+  <div style="display:flex;flex-direction:column;align-items:flex-start;gap:6px;">
+    <div class="mark-wordmark sz-lg"><span class="fyn">f<span style="margin-right:-0.04em;">y</span>n</span><span class="dot">.</span></div>
+    <div class="logo-cell-label" style="align-self:flex-start;">Header</div>
+  </div>
+  <div style="display:flex;flex-direction:column;align-items:flex-start;gap:6px;">
+    <div class="mark-wordmark sz-md"><span class="fyn">f<span style="margin-right:-0.04em;">y</span>n</span><span class="dot">.</span></div>
+    <div class="logo-cell-label" style="align-self:flex-start;">Document</div>
+  </div>
+  <div style="display:flex;flex-direction:column;align-items:flex-start;gap:6px;">
+    <div class="mark-wordmark sz-sm"><span class="fyn">f<span style="margin-right:-0.04em;">y</span>n</span><span class="dot">.</span></div>
+    <div class="logo-cell-label" style="align-self:flex-start;">Sub-header</div>
+  </div>
+  <div style="display:flex;flex-direction:column;align-items:flex-start;gap:6px;">
+    <div class="mark-wordmark sz-xs"><span class="fyn">f<span style="margin-right:-0.04em;">y</span>n</span><span class="dot">.</span></div>
+    <div class="logo-cell-label" style="align-self:flex-start;">Footer</div>
+  </div>
+  <div style="display:flex;flex-direction:column;align-items:flex-start;gap:6px;">
+    <div class="mark-wordmark sz-xxs"><span class="fyn">f<span style="margin-right:-0.04em;">y</span>n</span><span class="dot">.</span></div>
+    <div class="logo-cell-label" style="align-self:flex-start;">Min size</div>
+  </div>
+</div>
+
+<!-- ══════════════════════
+     COLOUR PALETTE
+══════════════════════ -->
+<div class="section-label">
+  <div class="section-label-text">Colour palette</div>
+  <div class="section-rule"></div>
+</div>
+
+<div class="palette">
+  <div class="swatch-cell">
+    <div class="swatch-block" style="background:#00C9B1;"></div>
+    <div class="swatch-info">
+      <div class="swatch-name">Performance teal</div>
+      <div class="swatch-hex">#00C9B1</div>
+      <div class="swatch-role">Primary accent · The dot</div>
+    </div>
+  </div>
+  <div class="swatch-cell">
+    <div class="swatch-block" style="background:#413D3D;"></div>
+    <div class="swatch-info">
+      <div class="swatch-name">Charcoal</div>
+      <div class="swatch-hex">#413D3D</div>
+      <div class="swatch-role">Wordmark · Headers</div>
+    </div>
+  </div>
+  <div class="swatch-cell">
+    <div class="swatch-block" style="background:#87BBAC;"></div>
+    <div class="swatch-info">
+      <div class="swatch-name">fyn green</div>
+      <div class="swatch-hex">#87BBAC</div>
+      <div class="swatch-role">Secondary accent · Features</div>
+    </div>
+  </div>
+  <div class="swatch-cell">
+    <div class="swatch-block" style="background:#ECEAEA;"></div>
+    <div class="swatch-info">
+      <div class="swatch-name">Pale grey</div>
+      <div class="swatch-hex">#ECEAEA</div>
+      <div class="swatch-role">Primary background</div>
+    </div>
+  </div>
+  <div class="swatch-cell">
+    <div class="swatch-block" style="background:#938685;"></div>
+    <div class="swatch-info">
+      <div class="swatch-name">Mid grey</div>
+      <div class="swatch-hex">#938685</div>
+      <div class="swatch-role">Body copy · Labels</div>
+    </div>
+  </div>
+  <div class="swatch-cell">
+    <div class="swatch-block" style="background:#B0A7A7;"></div>
+    <div class="swatch-info">
+      <div class="swatch-name">Light grey</div>
+      <div class="swatch-hex">#B0A7A7</div>
+      <div class="swatch-role">Sub-labels · Footer logo</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════
+     USAGE RULES
+══════════════════════ -->
+<div class="section-label">
+  <div class="section-label-text">Usage rules</div>
+  <div class="section-rule"></div>
+</div>
+
+<div class="rules-grid">
+  <div class="rule-cell">
+    <div class="rule-title">Always</div>
+    <div class="rule-item">
+      <div class="rule-dot dot-green"></div>
+      <div class="rule-text">Write as <strong>fyn.</strong> — lowercase f, teal dot, no space before the full stop</div>
+    </div>
+    <div class="rule-item">
+      <div class="rule-dot dot-green"></div>
+      <div class="rule-text">The dot is always <strong>#00C9B1</strong> — in every context, on every background</div>
+    </div>
+    <div class="rule-item">
+      <div class="rule-dot dot-green"></div>
+      <div class="rule-text">Use <strong>Syne 800</strong> for all logo and display text — no substitutions</div>
+    </div>
+    <div class="rule-item">
+      <div class="rule-dot dot-green"></div>
+      <div class="rule-text"><strong>Performance</strong> always follows in Manrope 500, letter-spaced, sentence case</div>
+    </div>
+    <div class="rule-item">
+      <div class="rule-dot dot-green"></div>
+      <div class="rule-text">Maintain clear space equal to the height of the <strong>f</strong> letterform on all sides</div>
+    </div>
+  </div>
+
+  <div class="rule-cell">
+    <div class="rule-title">Never</div>
+    <div class="rule-item">
+      <div class="rule-dot dot-red"></div>
+      <div class="rule-text">Never write <strong>Fyn.</strong> or <strong>FYN.</strong> — always lowercase</div>
+    </div>
+    <div class="rule-item">
+      <div class="rule-dot dot-red"></div>
+      <div class="rule-text">Never change the dot colour — it is always teal, never charcoal, white, or grey</div>
+    </div>
+    <div class="rule-item">
+      <div class="rule-dot dot-red"></div>
+      <div class="rule-text">Never place the logo on a busy photographic background without a clear backing</div>
+    </div>
+    <div class="rule-item">
+      <div class="rule-dot dot-red"></div>
+      <div class="rule-text">Never stretch, skew, outline, or add drop shadows to the mark</div>
+    </div>
+    <div class="rule-item">
+      <div class="rule-dot dot-red"></div>
+      <div class="rule-text">Never use below <strong>11px</strong> — legibility of the dot is the minimum size constraint</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════
+     TYPOGRAPHY
+══════════════════════ -->
+<div class="section-label">
+  <div class="section-label-text">Typography</div>
+  <div class="section-rule"></div>
+</div>
+
+<div class="grid-2">
+  <div class="type-cell">
+    <div class="type-label">Display &amp; logo — Syne 800</div>
+    <div class="type-specimen-text" style="letter-spacing:0.04em;">f<span style="margin-right:-0.04em;">y</span>n<span style="color:#00C9B1;">.</span> <span style="letter-spacing:0;">Performance</span></div>
+    <div class="type-detail">Used for: wordmark, product names, hero headlines · Always sentence case</div>
+  </div>
+  <div class="type-cell">
+    <div class="type-label">Body &amp; UI — Manrope 300 / 400 / 500 / 700</div>
+    <div style="font-family:'Manrope',sans-serif; font-size:15px; line-height:1.7; color:#413D3D; font-weight:400;">
+      Engineered for swimmers who live for the split. Technical gear, honest performance data — built for the block.
+    </div>
+    <div class="type-detail">Used for: all body copy, labels, feature text, sub-headings · Line height 1.6–1.7</div>
+  </div>
+</div>
+
+<div class="spacer"></div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-mark">f<span style="margin-right:-0.04em;">y</span>n<span>.</span> Performance</div>
+  <div class="footer-note">Brand identity document · <strong>Confidential</strong> · wearefyn.com</div>
+</div>
+
+</body>
+</html>
